@@ -1,0 +1,58 @@
+# ---- Unity згенеровані теки ----
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# ---- IDE / проєктні файли ----
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ---- ОС ----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# ---- Білди / пакети ----
+*.apk
+*.aab
+*.app
+*.unitypackage
+*.unitypackage.meta
+
+# ---- Імпортовані ассети (виключено за запитом) ----
+[Aa]ssets/TextMesh Pro/
+[Aa]ssets/TextMesh Pro.meta
+[Aa]ssets/Tileset/
+[Aa]ssets/Tileset.meta
+[Aa]ssets/topdown_shooter/
+[Aa]ssets/topdown_shooter.meta
+[Aa]ssets/Sprites/
+[Aa]ssets/Sprites.meta
+[Aa]ssets/_Recovery/
+[Aa]ssets/_Recovery.meta
+
+# ---- Python (генератор презентації) ----
+.pptx_venv/
+__pycache__/
